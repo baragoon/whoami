@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/baragoon/whoami/compare/v1.1.0...v1.1.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update go dependencies ([#14](https://github.com/baragoon/whoami/issues/14)) ([b6c4fb4](https://github.com/baragoon/whoami/commit/b6c4fb417db0c4d884c77ba32f08be7734c1e495))
+
 ## [1.1.0](https://github.com/baragoon/whoami/compare/v1.0.2...v1.1.0) (2026-11-28)
 
 

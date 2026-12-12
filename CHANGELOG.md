@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/baragoon/whoami/compare/v1.1.1...v1.1.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/grpc to v1.86.0 ([#22](https://github.com/baragoon/whoami/issues/22)) ([6220ce7](https://github.com/baragoon/whoami/commit/6220ce7421a8571b70ebc0ee3ca7f65494e68c20))
+
 ## [1.1.1](https://github.com/baragoon/whoami/compare/v1.1.0...v1.1.1) (2026-12-09)
 
 

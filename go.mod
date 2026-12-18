@@ -3,7 +3,7 @@ module github.com/baragoon/whoami
 go 1.27.5
 
 require (
-	github.com/coder/websocket v1.8.16
+	github.com/coder/websocket v1.8.17
 	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 )

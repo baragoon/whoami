@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.3](https://github.com/baragoon/whoami/compare/v1.1.2...v1.1.3) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/coder/websocket to v1.8.17 ([#27](https://github.com/baragoon/whoami/issues/27)) ([493dd02](https://github.com/baragoon/whoami/commit/493dd020d0f86c67752dba92e5efb04033d191b6))
+
 ## [1.1.2](https://github.com/baragoon/whoami/compare/v1.1.1...v1.1.2) (2026-12-12)
 
 

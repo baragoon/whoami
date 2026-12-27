@@ -41,7 +41,7 @@ WebSocket echo.
 
 #### `/health`
 
-Heath check.
+Health check.
 
 - `GET`, `HEAD`, ...: returns a response with the status code defined by the `POST`
 - `POST`: changes the status code of the `GET` (`HEAD`, ...) response.
@@ -157,11 +157,9 @@ $ grpcurl -plaintext -proto grpc.proto localhost:8080 whoami.Whoami/Bench
 ```
 
 ```yml
-version: '3.9'
-
 services:
   whoami:
-    image: ghcr.io/baragoon/whoami:v1.1.3
+    image: ghcr.io/baragoon/whoami:v1.1.3 # x-release-please-version
     command:
        # It tells whoami to start listening on 2001 instead of 80
        - --port=2001

@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.5](https://github.com/baragoon/whoami/compare/v1.1.4...v1.1.5) (2026-12-27)
+
+
+### Bug Fixes
+
+* upgrade Alpine packages during image build ([47c66fd](https://github.com/baragoon/whoami/commit/47c66fda85802f18b46ffe1ba8ae2f91229deea8))
+
 ## [1.1.4](https://github.com/baragoon/whoami/compare/v1.1.3...v1.1.4) (2026-12-27)
 
 

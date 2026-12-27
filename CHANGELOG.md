@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.1.4](https://github.com/baragoon/whoami/compare/v1.1.3...v1.1.4) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** update Go dependencies and Renovate tracking ([#32](https://github.com/baragoon/whoami/issues/32)) ([d593484](https://github.com/baragoon/whoami/commit/d5934847011f703aac21205da4442aad707a5bbd))
+
+
+### Miscellaneous Chores
+
+* **config:** add release-please configuration and manifest files ([5f9467c](https://github.com/baragoon/whoami/commit/5f9467cbe55dc3b6c2f62e8c88b4b3c5270a09fc))
+* **deps:** update ghcr.io/baragoon/whoami docker tag to v1.1.3 ([a28fce0](https://github.com/baragoon/whoami/commit/a28fce056bac0023b6454303580ae36d5f253b7b))
+* **deps:** update go dependencies ([#33](https://github.com/baragoon/whoami/issues/33)) ([d609c15](https://github.com/baragoon/whoami/commit/d609c157ecef266ee8539035a386cbe64c137528))
+* **deps:** update golangci/golangci-lint-action action to v10 ([#30](https://github.com/baragoon/whoami/issues/30)) ([b6f8ded](https://github.com/baragoon/whoami/commit/b6f8dedab3906d1332af3542a1e18ed06cdd41a3))
+
 ## [1.1.3](https://github.com/baragoon/whoami/compare/v1.1.2...v1.1.3) (2026-12-19)
 
 

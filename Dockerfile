@@ -2,7 +2,7 @@
 
 FROM golang:1.27.5-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS builder
 
-RUN apk --no-cache --no-progress add git ca-certificates tzdata make \
+RUN apk upgrade --no-cache && apk add --no-cache git ca-certificates tzdata make \
     && update-ca-certificates \
     && rm -rf /var/cache/apk/*
 

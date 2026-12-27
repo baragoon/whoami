@@ -20,7 +20,18 @@
     ":semanticCommits"
   ],
   "forkProcessing": "enabled",
+  "osvVulnerabilityAlerts": true,
   "packageRules": [
+    {
+      "description": "Track indirect Go dependencies",
+      "enabled": true,
+      "matchDepTypes": [
+        "indirect"
+      ],
+      "matchManagers": [
+        "gomod"
+      ]
+    },
     {
       "groupName": "go dependencies",
       "matchDepTypes": [

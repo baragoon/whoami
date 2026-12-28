@@ -160,7 +160,7 @@ $ grpcurl -plaintext -proto grpc.proto localhost:8080 whoami.Whoami/Bench
 ```yml
 services:
   whoami:
-    image: ghcr.io/baragoon/whoami:v1.1.5
+    image: ghcr.io/baragoon/whoami:v1.1.6
     command:
        # It tells whoami to start listening on 2001 instead of 80
        - --port=2001

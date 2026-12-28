@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.6](https://github.com/baragoon/whoami/compare/v1.1.5...v1.1.6) (2026-12-28)
+
+
+### Miscellaneous Chores
+
+* **other:** pin trivy version on workflow and track with renovate ([f4e4744](https://github.com/baragoon/whoami/commit/f4e4744aed44dcf61ac9f1db6c88481a4fe3073f))
+
 ## [1.1.5](https://github.com/baragoon/whoami/compare/v1.1.4...v1.1.5) (2026-12-27)
 
 

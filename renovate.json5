@@ -2,19 +2,6 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "assignees": ["baragoon"],
   "configMigration": true,
-  "customManagers": [
-    {
-      "customType": "regex",
-      "datasourceTemplate": "docker",
-      "managerFilePatterns": [
-        "/^README\\.md$/"
-      ],
-      "matchStrings": [
-        "(?<depName>ghcr\\.io/baragoon/whoami):(?<currentValue>v?\\d+\\.\\d+\\.\\d+)"
-      ],
-      "versioningTemplate": "semver"
-    }
-  ],
   "extends": [
     "config:best-practices",
     ":semanticCommits"
@@ -67,18 +54,6 @@
       "separateMinorPatch": true,
       "separateMultipleMinor": true
     },
-    {
-      "automerge": true,
-      "automergeType": "branch",
-      "ignoreTests": true,
-      "matchManagers": [
-        "custom.regex"
-      ],
-      "matchPackageNames": [
-        "ghcr.io/baragoon/whoami"
-      ],
-      "pinDigests": false
-    }
   ],
   "postUpdateOptions": [
     "gomodTidy"

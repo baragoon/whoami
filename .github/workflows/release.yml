@@ -13,12 +13,16 @@ on:
   workflow_dispatch: {}
 
 permissions:
+  contents: read
   issues: write
+  security-events: write
 
 jobs:
   release:
     name: Release Process
     runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ inputs.tag || github.ref_name }}
     permissions:
       contents: write
       packages: write
@@ -31,6 +35,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+          ref: ${{ inputs.tag || github.ref }}
 
       - name: Set up Go
         uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
@@ -58,24 +63,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      # - name: Trigger Renovate rescan
-      #   if: success()
-      #   env:
-      #     GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      #     GH_REPO: ${{ github.repository }}
-      #   run: |
-      #     num=$(gh issue list --state open --search "Dependency Dashboard in:title" \
-      #           --json number --jq '.[0].number')
-      #     [ -z "$num" ] && { echo "No dashboard issue found"; exit 0; }
-      #     gh issue view "$num" --json body --jq .body > body.md
-      #     if grep -q -- '- \[x\] <!-- manual job -->' body.md; then
-      #       echo "Checkbox already ticked, a run is already requested"
-      #       exit 0
-      #     fi
-      #     if ! grep -q -- '- \[ \] <!-- manual job -->' body.md; then
-      #       echo "Manual job checkbox not found in issue #$num"
-      #       exit 1
-      #     fi
-      #     sed -i 's/- \[ \] <!-- manual job -->/- [x] <!-- manual job -->/' body.md
-      #     gh issue edit "$num" --body-file body.md
-      #     echo "Ticked manual job checkbox on issue #$num"
+  scan:
+    name: Scan published Docker image
+    needs: release
+    uses: ./.github/workflows/trivy-scan.yml
+    with:
+      tag: ${{ needs.release.outputs.tag }}
+    secrets: inherit
